@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Manrope", sans-serif;
+    overflow: hidden;
+}
+:root{
+    --Blue-200: hsl(193, 38%, 86%);
+    --Green-300: hsl(150, 100%, 66%);
+    --Blue-600: hsl(217, 19%, 38%);
+    --Blue-900: hsl(217, 19%, 24%);
+    --Blue-950: hsl(218, 23%, 16%);
+}
+body{
+    background: var(--Blue-950);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 120vh;
+}
+.container{
+    background: var(--Blue-900);
+    padding: 30px;
+    border-radius: 10px;
+    width: 500px;
+    position: relative;
+    box-shadow: 0px 10px 10px rgb(0, 0, 0, 0.1);
+    overflow: visible;
+}
+
+h6{
+    color: var(--Green-300);
+    letter-spacing: 4px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 12px;
+    margin-bottom: 30px;
+}
+p{
+    text-align: center;
+    font-size: 26px;
+    color: var(--Blue-200);
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+picture{
+    display: flex;
+    justify-content: center;
+}
+.line{
+    width: 420px;
+    margin-bottom: 30px;
+}
+.button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    background: var(--Green-300);
+    border-radius: 50%;
+    position: absolute;
+    bottom: -25px;
+    left: 44%;
+    transition: 0.3s;
+}
+.button:hover{
+    /* we give 0 0 so it doesn`t move horisently or vertaclly and 20 px so it`s spreads */
+    box-shadow: 0px 0px 20px var(--Green-300);
+    cursor: pointer;
+}
+.button img{
+    width: 20px;
+}
+
+@media(max-width: 375px){
+    .container{
+        max-width: 90%;
+        overflow: visible;
+        padding-top: 40px;
+    }
+    .button{
+        left: 40%;
+    }
+
+}
